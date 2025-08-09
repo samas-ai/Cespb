@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CESPB - Centro de Estudos e Pós-Graduação em Enfermagem</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="p-3 bg-dark text-white">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark p-0">
+                <a class="navbar-brand d-flex align-items-center text-white text-decoration-none" href="/">
+                    <img src="images/logo.png" alt="Logo CESPB" class="logo">
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a href="#home" class="nav-link px-2 text-white">Home</a></li>
+                        <li class="nav-item"><a href="#cursos" class="nav-link px-2 text-white">Cursos</a></li>
+                        <li class="nav-item"><a href="#sobre" class="nav-link px-2 text-white">Sobre</a></li>
+                        <li class="nav-item"><a href="#contato" class="nav-link px-2 text-white">Contato</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section text-center text-white">
+        <div class="container">
+            <h1 class="display-4">Transforme sua carreira na Enfermagem com o CESPB</h1>
+            <p class="lead">Mais de 700 alunos inseridos no mercado de trabalho!</p>
+            <a href="https://wa.me/5583999865737?text=Olá! Gostaria de saber mais sobre as pós-graduações do CESPB." class="btn-hero" target="_blank">
+                Matricule-se Já
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        fill-rule="evenodd"
+                        d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z"
+                        clip-rule="evenodd"
+                    ></path>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <section id="cursos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                Nossas Pós-Graduações em Enfermagem
+            </h2>
+            
+            <div class="d-none d-lg-block">
+                <div id="coursesCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#coursesCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#coursesCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#coursesCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center">
+                                <div class="col-md-5 mb-4">
+                                    <div class="card">
+                                        <img src="images/auditoria.webp" class="card-img-top" alt="Enfermagem em Dermatologia">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-spa me-2" style="color: var(--secondary-color);"></i>
+                                                Enfermagem em Dermatologia
+                                            </h5>
+                                            <p class="card-text">Especialize-se no cuidado dermatológico e amplie suas oportunidades profissionais.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5 mb-4">
+                                    <div class="card">
+                                        <img src="images/auditoria.webp" class="card-img-top" alt="Enfermagem em Urgência, Emergência e UTI">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-heartbeat me-2" style="color: var(--primary-color);"></i>
+                                                Enfermagem em Urgência, Emergência e UTI
+                                            </h5>
+                                            <p class="card-text">Torne-se especialista em situações críticas e cuidados intensivos.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-md-5 mb-4">
+                                    <div class="card">
+                                        <img src="images/auditoria.webp" class="card-img-top" alt="Enfermagem em Obstetrícia e Neonatologia">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-baby me-2" style="color: var(--secondary-color);"></i>
+                                                Enfermagem em Obstetrícia e Neonatologia
+                                            </h5>
+                                            <p class="card-text">Especialize-se no cuidado materno-infantil e neonatal.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5 mb-4">
+                                    <div class="card">
+                                        <img src="images/oncologia.webp" class="card-img-top" alt="Enfermagem em Oncologia e Hematologia">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-ribbon me-2" style="color: var(--primary-color);"></i>
+                                                Enfermagem em Oncologia e Hematologia
+                                            </h5>
+                                            <p class="card-text">Desenvolva competências no cuidado oncológico e hematológico.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-md-5 mb-4">
+                                    <div class="card">
+                                        <img src="images/auditoria.webp" class="card-img-top" alt="Auditoria e Gestão em Saúde">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-chart-line me-2" style="color: var(--secondary-color);"></i>
+                                                Auditoria e Gestão em Saúde
+                                            </h5>
+                                            <p class="card-text">Multidisciplinar - Especialize-se em gestão e auditoria nos serviços públicos e privados.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="carousel-control-prev" type="button" data-bs-target="#coursesCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#coursesCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Próximo</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="d-lg-none">
+                <div id="mobileCoursesCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#mobileCoursesCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#mobileCoursesCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#mobileCoursesCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#mobileCoursesCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#mobileCoursesCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center">
+                                <div class="col-10 col-sm-8 col-md-6">
+                                    <div class="card">
+                                        <img src="images/auditoria.webp" class="card-img-top" alt="Enfermagem em Dermatologia">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-spa me-2" style="color: var(--secondary-color);"></i>
+                                                Enfermagem em Dermatologia
+                                            </h5>
+                                            <p class="card-text">Especialize-se no cuidado dermatológico e amplie suas oportunidades profissionais.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-10 col-sm-8 col-md-6">
+                                    <div class="card">
+                                        <img src="images/auditoria.webp" class="card-img-top" alt="Enfermagem em Urgência, Emergência e UTI">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-heartbeat me-2" style="color: var(--primary-color);"></i>
+                                                Enfermagem em Urgência, Emergência e UTI
+                                            </h5>
+                                            <p class="card-text">Torne-se especialista em situações críticas e cuidados intensivos.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-10 col-sm-8 col-md-6">
+                                    <div class="card">
+                                        <img src="images/auditoria.webp" class="card-img-top" alt="Enfermagem em Obstetrícia e Neonatologia">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-baby me-2" style="color: var(--secondary-color);"></i>
+                                                Enfermagem em Obstetrícia e Neonatologia
+                                            </h5>
+                                            <p class="card-text">Especialize-se no cuidado materno-infantil e neonatal.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-10 col-sm-8 col-md-6">
+                                    <div class="card">
+                                        <img src="images/oncologia.webp" class="card-img-top" alt="Enfermagem em Oncologia e Hematologia">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-ribbon me-2" style="color: var(--primary-color);"></i>
+                                                Enfermagem em Oncologia e Hematologia
+                                            </h5>
+                                            <p class="card-text">Desenvolva competências no cuidado oncológico e hematológico.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-10 col-sm-8 col-md-6">
+                                    <div class="card">
+                                        <img src="images/auditoria.webp" class="card-img-top" alt="Auditoria e Gestão em Saúde">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                <i class="fas fa-chart-line me-2" style="color: var(--secondary-color);"></i>
+                                                Auditoria e Gestão em Saúde
+                                            </h5>
+                                            <p class="card-text">Multidisciplinar - Especialize-se em gestão e auditoria nos serviços públicos e privados.</p>
+                                            <a href="https://wa.me/5583999865737" class="btn btn-custom">
+                                                <i class="fab fa-whatsapp me-2"></i>Fale Conosco
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="carousel-control-prev" type="button" data-bs-target="#mobileCoursesCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#mobileCoursesCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Próximo</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2>
+                        CESPB: Elevando a Enfermagem a um Novo Patamar
+                    </h2>
+                    
+                    <p>
+                        <i class="fas fa-calendar-alt me-2" style="color: var(--primary-color);"></i>
+                        Há 6 anos, no coração do Complexo Jurídico de Campina Grande-PB, o CESPB se dedica a impulsionar a carreira dos profissionais de enfermagem. Nascemos da visão de nossa diretora, a enfermeira e professora <strong>Layze Amanda</strong>, que, por conhecer de perto os desafios e as aspirações da profissão, atua como uma verdadeira agente de transformação.
+                    </p>
+                    
+                    <p>
+                        <i class="fas fa-lightbulb me-2" style="color: var(--primary-color);"></i>
+                        Nosso compromisso é ir além do ensino tradicional. Buscamos incansavelmente o que há de mais moderno e inovador em educação para capacitar você. Seja para <strong>empreender na área da saúde, conquistar a melhor vaga CLT ou garantir sua aprovação em concursos públicos</strong>, nossos cursos de pós-graduação, capacitação e eventos são desenhados para o seu sucesso.
+                    </p>
+                    
+                    <p>
+                        <i class="fas fa-handshake me-2" style="color: var(--primary-color);"></i>
+                        Mais do que uma instituição de ensino, somos o <strong>parceiro que acredita no seu potencial</strong> e oferece as ferramentas para você transformar sua realidade profissional e pessoal.
+                    </p>
+                    
+                    <div class="mt-4">
+                        <p class="fw-bold text-center" style="font-size: 1.3rem;">
+                            CESPB. Qualidade e seriedade que impulsionam carreiras.
+                        </p>
+                        <h4 class="text-center" style="font-size: 1.5rem;">
+                            #VemSerCESPB
+                        </h4>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <video autoplay muted loop class="video-about rounded">
+                        <source src="videos/cespb.mp4" type="video/mp4">
+                        Seu navegador não suporta a tag de vídeo.
+                    </video>
+                    <div class="mt-3 text-center">
+                        <div class="row">
+                            <div class="col-6">
+                                <div class="stats-card-primary text-white p-3 rounded stats-card">
+                                    <h3 class="text-white">27+</h3>
+                                    <p class="mb-0">Turmas Formadas</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="stats-card-secondary text-white p-3 rounded stats-card">
+                                    <h3 class="text-white">700+</h3>
+                                    <p class="mb-0">Alunos no Mercado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row mt-2">
+                            <div class="col-12">
+                                <div class="stats-card-gradient text-white p-3 rounded stats-card">
+                                    <h3 class="text-white">1000+</h3>
+                                    <p class="mb-0">Pessoas Capacitadas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2>Entre em Contato</h2>
+                    <p class="lead">Fale conosco e dê o próximo passo na sua carreira!</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-4 text-center">
+                    <div class="bg-white p-4 rounded contact-card h-100">
+                        <div class="mb-3">
+                            <i class="fab fa-whatsapp fa-2x" style="color: #25D366;"></i>
+                        </div>
+                        <h5>Telefone/WhatsApp</h5>
+                        <p class="mb-2">(83) 9 9986-5737</p>
+                        <a href="https://wa.me/5583999865737?text=Olá! Gostaria de saber mais sobre as pós-graduações do CESPB." class="btn btn-custom" target="_blank">Chamar no WhatsApp</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 text-center">
+                    <div class="bg-white p-4 rounded contact-card h-100">
+                        <div class="mb-3">
+                            <i class="fab fa-instagram fa-2x" style="color: #E4405F;"></i>
+                        </div>
+                        <h5>Instagram</h5>
+                        <p class="mb-2">@cespbcg</p>
+                        <a href="https://instagram.com/cespbcg" class="btn btn-custom" target="_blank">Seguir no Instagram</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 text-center">
+                    <div class="bg-white p-4 rounded contact-card h-100">
+                        <div class="mb-3">
+                            <i class="fas fa-map-marker-alt fa-2x" style="color: var(--primary-color);"></i>
+                        </div>
+                        <h5>Localização</h5>
+                        <p class="mb-2">Centro Jurídico Ronaldo Cunha Lima<br>
+                        Campina Grande-PB</p>
+                        <p class="text-muted small mb-3">Rua Vice-Prefeito Antônio de Carvalho Souza, 450<br>
+                        Estação Velha - CEP: 58.410-050</p>
+                        
+                        <div class="map-container mb-3">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.2876545023487!2d-35.8838806!3d-7.2175392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ac1e7a7a7a7a7a7%3A0x1234567890abcdef!2sR.%20Vice-Prefeito%20Ant%C3%B4nio%20de%20Carvalho%20Souza%2C%20450%20-%20Esta%C3%A7%C3%A3o%20Velha%2C%20Campina%20Grande%20-%20PB%2C%2058410-050!5e0!3m2!1spt-BR!2sbr!4v1699999999999!5m2!1spt-BR!2sbr" 
+                                width="100%" 
+                                height="200" 
+                                style="border:0; border-radius: 8px;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        
+                        <a href="https://maps.google.com/?q=Rua+Vice-Prefeito+Antônio+de+Carvalho+Souza,+450,+Estação+Velha,+Campina+Grande,+PB" class="btn btn-custom" target="_blank">
+                            <i class="fas fa-directions me-2"></i>Como Chegar
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <h4 style="color: var(--secondary-color);">#VemSerCESPB🚀</h4>
+                <p class="text-muted">Transformando carreiras há 6 anos</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h6 class="mb-1 text-white">CESPB - Centro de Estudos e Pós-Graduação em Enfermagem</h6>
+                    <p class="mb-0 text-muted">Transformando carreiras na enfermagem há 6 anos</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-1">Campina Grande - PB</p>
+                    <p class="mb-0 text-muted text">&copy; 2025 CESPB. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
